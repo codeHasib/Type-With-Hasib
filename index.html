@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Typing Test | CoDeHaSiB</title>
+</head>
+
+<body>
+    <header>
+        <h2 class="logo">CoDeHaSiB</h2>
+        <h2 class="pageHeading">Typing Test</h2>
+    </header>
+
+    <nav class="modes">
+        <h3 class="modesHeader">
+            Select Mode
+        </h3>
+        <p class="warningMessage">
+        </p>
+        <div class="modesBtns">
+            <button class="paraMode">
+                Paragraph
+            </button>
+            <button class="second30">
+                30 Second
+            </button>
+            <button class="second60">
+                60 Second
+            </button>
+        </div>
+        <p class="selectedMode">
+            Selected Mode : <span class="modeSelected"> </span>
+        </p>
+    </nav>
+
+    <div class="testContent">
+        <h2 class="timerDisplay">
+        </h2>
+        <textarea name="" id="" class="testText" readonly></textarea>
+
+        <textarea name="" id="" class="userText" placeholder="Type here to start"></textarea>
+
+        <div class="actionBtns">
+            <!-- <button class="startBtn">
+                Start
+            </button> -->
+            <button class="resetBtn">
+                <i class="fa-solid fa-arrow-rotate-right"></i>
+            </button>
+        </div>
+
+    </div>
+
+
+    <!-- Dummy Result Area -->
+    <div class="resultDisplay">
+        <div class="resultContent">
+            <h1 class="resultHeading">
+                Result
+            </h1>
+            <h2 class="accuracy">
+                Accuracy: 93%
+            </h2>
+            <h2 class="wpm">
+                WPM : 60wpm
+            </h2>
+            <h2 class="mistakes">
+                Errors : 5
+            </h2>
+            <button class="restartBtn">
+                <i class="fa-solid fa-arrow-rotate-right"></i>
+            </button>
+
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
