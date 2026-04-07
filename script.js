@@ -16,7 +16,6 @@ const paragraphs = [
     "patience is difficult in a world where everything feels instant but real skill real strength and real success all require time those who understand this truth stop rushing the process and start respecting the journey which makes their growth steady and long lasting"
 ];
 
-
 // Mode Buttons & Selected Option UI
 const second30Btn = document.querySelector(".second30");
 const second60Btn = document.querySelector(".second60");
